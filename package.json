@@ -1,7 +1,7 @@
 {
-  "name": "librecorsa",
+  "name": "rukus-drive-pro",
   "version": "0.2.0",
-  "description": "Open-source, browser-based motorsport simulator with 500 Hz vehicle dynamics.",
+  "description": "RUKUS DRIVE - Open-source, browser-based motorsport simulator with 500 Hz vehicle dynamics.",
   "license": "AGPL-3.0-or-later",
   "private": true,
   "scripts": {
